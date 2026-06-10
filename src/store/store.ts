@@ -1,13 +1,11 @@
 import { configureStore } from "@reduxjs/toolkit";
-import favoritesReducer from './favoritesSlice'
-import authReducer from './authSlice'
+import cartReducer from './cartSlice'
 
 export const store = configureStore({
-  reducer: {
-    favorites: favoritesReducer,
-    auth: authReducer
-  }
-});
+    reducer: {
+        cart: cartReducer
+    }
+})
 
 export type RootState = ReturnType<typeof store.getState>
 export type AppDispatch = typeof store.dispatch
