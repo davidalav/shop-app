@@ -1,0 +1,10 @@
+.navBarCont {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.websiteName {
+    padding: 20px 0 0 0;
+    font-size: 20px;
+}
